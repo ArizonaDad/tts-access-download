@@ -5,8 +5,9 @@ through JAWS or NVDA. It is ready for Legendary Encounters (Alien) and Red Drago
 
 ## Download
 
-Get the newest zip from the Releases page of this repository: the file named `TTS-Access-` with a version number,
-under Assets.
+Download the newest version straight away: https://github.com/ArizonaDad/tts-access-download/releases/latest/download/TTS-Access.zip
+
+That link always gives the newest version. Older versions are on the Releases page of this repository.
 
 ## What you need
 
